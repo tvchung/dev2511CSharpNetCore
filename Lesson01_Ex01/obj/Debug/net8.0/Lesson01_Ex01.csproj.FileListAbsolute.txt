@@ -1,0 +1,14 @@
+D:\devmaster.edu.vn\dev2511CSharpNetCore\Lesson01_Ex01\bin\Debug\net8.0\Lesson01_Ex01.exe
+D:\devmaster.edu.vn\dev2511CSharpNetCore\Lesson01_Ex01\bin\Debug\net8.0\Lesson01_Ex01.deps.json
+D:\devmaster.edu.vn\dev2511CSharpNetCore\Lesson01_Ex01\bin\Debug\net8.0\Lesson01_Ex01.runtimeconfig.json
+D:\devmaster.edu.vn\dev2511CSharpNetCore\Lesson01_Ex01\bin\Debug\net8.0\Lesson01_Ex01.dll
+D:\devmaster.edu.vn\dev2511CSharpNetCore\Lesson01_Ex01\bin\Debug\net8.0\Lesson01_Ex01.pdb
+D:\devmaster.edu.vn\dev2511CSharpNetCore\Lesson01_Ex01\obj\Debug\net8.0\Lesson01_Ex01.GeneratedMSBuildEditorConfig.editorconfig
+D:\devmaster.edu.vn\dev2511CSharpNetCore\Lesson01_Ex01\obj\Debug\net8.0\Lesson01_Ex01.AssemblyInfoInputs.cache
+D:\devmaster.edu.vn\dev2511CSharpNetCore\Lesson01_Ex01\obj\Debug\net8.0\Lesson01_Ex01.AssemblyInfo.cs
+D:\devmaster.edu.vn\dev2511CSharpNetCore\Lesson01_Ex01\obj\Debug\net8.0\Lesson01_Ex01.csproj.CoreCompileInputs.cache
+D:\devmaster.edu.vn\dev2511CSharpNetCore\Lesson01_Ex01\obj\Debug\net8.0\Lesson01_Ex01.dll
+D:\devmaster.edu.vn\dev2511CSharpNetCore\Lesson01_Ex01\obj\Debug\net8.0\refint\Lesson01_Ex01.dll
+D:\devmaster.edu.vn\dev2511CSharpNetCore\Lesson01_Ex01\obj\Debug\net8.0\Lesson01_Ex01.pdb
+D:\devmaster.edu.vn\dev2511CSharpNetCore\Lesson01_Ex01\obj\Debug\net8.0\Lesson01_Ex01.genruntimeconfig.cache
+D:\devmaster.edu.vn\dev2511CSharpNetCore\Lesson01_Ex01\obj\Debug\net8.0\ref\Lesson01_Ex01.dll

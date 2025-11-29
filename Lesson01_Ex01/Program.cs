@@ -1,0 +1,10 @@
+﻿namespace Lesson01_Ex01
+{
+	internal class Program
+	{
+		static void Main(string[] args)
+		{
+			Console.WriteLine("Hello, World!");
+		}
+	}
+}
